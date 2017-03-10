@@ -63,3 +63,5 @@ CowboyもWebSocketに対応しており、WebSocket専用の[ハンドラ](https
 このhtmlファイルと[jqueryのライブラリファイル](https://github.com/ohr486/elixir_handson_demo/raw/master/priv/static_files/jquery.min.js)を、``priv/static_files``以下に配置してください。
 
 静的ファイルは``/static/...``としてアクセスできるので、チャットページは[http://localhost:4000/static/chat.html](http://localhost:4000/static/chat.html)として確認することができます。
+
+![chat画面](https://github.com/ohr486/elixir_handson_demo/wiki/images/chat-client.png)
