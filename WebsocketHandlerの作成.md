@@ -102,10 +102,16 @@ WebSocketの通信が始まった際に一度だけcallされる``websocket_init
   end
 ```
 
+### 4. 接続が切断されると購読を停止(unsubscribe)する
 
+接続が切断されると、``terminate``がcallされるので、以下の様にして購読を停止します。
 
-
-
+```
+  def terminate(_reason, _req, _opts) do
+    Phoenix.PubSub.unsubscribe(:chat_pubsub, "mytopic")
+    :ok
+  end
+```
 
 ## チャットの実装
 
