@@ -19,3 +19,23 @@ phoenix_pubsubは名前の通り[phoenix](http://www.phoenixframework.org/)の�
     ]
   end
 ```
+
+### 2. アプリへの組み込み
+
+``mix.exs``の``application``にも同様に組み込みます。
+
+```
+  def application do
+    # Specify extra applications you'll use from Erlang/Elixir
+    [extra_applications: [:logger, :cowboy, :phoenix_pubsub], # ココ! に追加
+     mod: {Demo.Application, []}]
+  end
+```
+
+### 3. configにPubSubの設定を追加
+
+
+
+
+
+
