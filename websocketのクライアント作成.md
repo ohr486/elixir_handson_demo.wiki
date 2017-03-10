@@ -25,8 +25,8 @@ CowboyもWebSocketに対応しており、WebSocket専用の[ハンドラ](https
     </style>
   </head>
   <body>
+    チャットメッセージ
     <ul id="messages"></ul>
-    room1
     <form id="chatbox">
       <textarea></textarea>
       <input type="submit" value="送信" />
