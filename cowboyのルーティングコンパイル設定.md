@@ -32,3 +32,4 @@ cowboyによってルーティングが読み込み実行される際、事前�
 ```
 
 [:cowboy.start_clear](https://ninenines.eu/docs/en/cowboy/2.0/manual/cowboy.start_clear/)でTCPによるコネクション受付を開始します。
+この例では4000番ポートで``routes``で定義されるTCP通信のアクセスを受け付けます。
