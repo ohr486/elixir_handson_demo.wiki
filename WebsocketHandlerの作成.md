@@ -38,7 +38,11 @@ def terminate(reason, undefined, state) do
 end
 ```
 
+## クライアントへのメッセージ送受信
+
+``websocket_init``,``websocket_handle``,``websocket_info``の3つのコールバック関数は、
+``{:reply, {:text, データ}, opts}``を関数の結果として返すと、
+WebSocketで接続しているクライアントにデータが送信されます。
 
 
 
-## 
