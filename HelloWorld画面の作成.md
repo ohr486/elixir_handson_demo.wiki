@@ -4,7 +4,7 @@
 
 | URL | ステータスコード | ヘッダ | ボディ |
 | --- | --- | --- | --- |
-| / | 200 | content-type : text/plain | "Hello, World" という文字列 |
+| / | 200 | content-type : text/plain | "Hello, Cowboy Handler!" という文字列 |
 
 ## 必要な作業
 
