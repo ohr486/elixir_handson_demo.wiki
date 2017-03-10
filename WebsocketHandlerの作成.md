@@ -119,3 +119,9 @@ WebSocketの通信が始まった際に一度だけcallされる``websocket_init
 以上の関数を実装したハンドラは[こちら](https://github.com/ohr486/elixir_handson_demo/blob/master/lib/demo/web_socket_handler.ex)になります。
 
 モジュールの最初に、``@behaviour :cowboy_websocket``と宣言している事に注意してください。
+
+## 動作確認
+
+それでは、``http://localhost:4000/static/chat.html``を開いて動作を確認してみてください。
+複数のブラウザで画面を開いてチャットが実現されているのを確認できたでしょうか？
+
