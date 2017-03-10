@@ -11,8 +11,7 @@
 HelloWorld画面を作成する為、以下の作業を行います。
 
 ### 1. ルーティングに定義を追加
-
-[cowboyのルーティングコンパイル設定](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB%E8%A8%AD%E5%AE%9A)の``start_cowboy``関数にルーティング定義``{"/", Demo.HelloHandler, []}``を追加します。
+[cowboyのルーティング設定](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E8%A8%AD%E5%AE%9A)を参考に、[cowboyのルーティングコンパイル設定](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%81%AE%E3%83%AB%E3%83%BC%E3%83%86%E3%82%A3%E3%83%B3%E3%82%B0%E3%82%B3%E3%83%B3%E3%83%91%E3%82%A4%E3%83%AB%E8%A8%AD%E5%AE%9A)の``start_cowboy``関数にルーティング定義``{"/", Demo.HelloHandler, []}``を追加します。
 
 ```
   def start_cowboy do
@@ -26,4 +25,6 @@ HelloWorld画面を作成する為、以下の作業を行います。
   end
 ```
 
-### 2. HelloHandlerを作成
+### 2. Demo.HelloHandlerを作成
+
+[cowboyのハンドラ設定](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%83%A9%E8%A8%AD%E5%AE%9A)を参考に、``lib/demo``ディレクトリ以下に``hello_handler.ex``ファイルを以下の様に作成してください。
