@@ -69,3 +69,4 @@ $
 
 ブラウザでアクセスすると以下の様になります。
 
+![Hello画面](https://github.com/ohr486/elixir_handson_demo/wiki/images/hello-handler.png)
