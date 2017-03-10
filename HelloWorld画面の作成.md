@@ -39,3 +39,33 @@ defmodule Demo.HelloHandler do
   end
 end
 ```
+
+### 3. Access!
+
+それでは、``iex -S mix``でアプリを起動して、``http://localhost:4000/``にアクセスしてみましょう。
+
+```
+~/G/elixir_handson_demo ❯❯❯ iex -S mix
+Erlang/OTP 19 [erts-8.2] [source] [64-bit] [smp:4:4] [async-threads:10] [hipe] [kernel-poll:false]
+
+Compiling 5 files (.ex)
+Generated demo app
+Interactive Elixir (1.4.1) - press Ctrl+C to exit (type h() ENTER for help)
+iex(1)>
+```
+
+```
+$ url http://localhost:4000/
+Hello, Cowboy Handler! 
+$ curl -I http://localhost:4000/
+HTTP/1.1 200 OK
+content-length: 22
+content-type: text/plain
+date: Fri, 10 Mar 2017 08:46:46 GMT
+server: Cowboy
+
+$
+```
+
+ブラウザでアクセスすると以下の様になります。
+
