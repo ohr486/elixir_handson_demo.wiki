@@ -125,3 +125,4 @@ WebSocketの通信が始まった際に一度だけcallされる``websocket_init
 それでは、``http://localhost:4000/static/chat.html``を開いて動作を確認してみてください。
 複数のブラウザで画面を開いてチャットが実現されているのを確認できたでしょうか？
 
+![チャットデモ](https://github.com/ohr486/elixir_handson_demo/wiki/images/chat-demo.png)
