@@ -30,13 +30,13 @@
 
 ## 応用編
 
+* [[PubSubの組み込み]]
+
 * [[websocketのクライアント作成]]
 
 * [[websocketのルーティング定義]]
 
 * [[WebsocketHandlerの作成]]
-
-* [[PubSubの組み込み]]
 
 ## 次のステップは？
 
