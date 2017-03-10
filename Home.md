@@ -32,6 +32,8 @@
 
 * [[websocketのクライアント作成]]
 
+* [[websocketのルーティング定義]]
+
 * [[WebsocketHandlerの作成]]
 
 ## 次のステップは？
