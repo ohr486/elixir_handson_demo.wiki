@@ -36,6 +36,8 @@
 
 * [[WebsocketHandlerの作成]]
 
+* [[PubSub]]
+
 ## 次のステップは？
 
 * [Phoenixハンズオン](https://github.com/ohr486/tokyoex_handson_demo)
