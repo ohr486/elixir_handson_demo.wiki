@@ -3,3 +3,19 @@
 今回のデモではチャットのPubSub機能は[phoenix_pubsub](https://github.com/phoenixframework/phoenix_pubsub)を使って実装します。
 phoenix_pubsubは名前の通り[phoenix](http://www.phoenixframework.org/)のチャネルの基盤となるPubSub機能を提供するライブラリですが、単体でも利用できます。
 
+## phoenix_pubsubの組み込み
+
+[cowboyモジュールの組み込み](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%83%A2%E3%82%B8%E3%83%A5%E3%83%BC%E3%83%AB%E3%81%AE%E7%B5%84%E3%81%BF%E8%BE%BC%E3%81%BF)でcowboyをアプリに組み込んだ様に、phoenix_pubsubを以下の手順で組み込みます。
+
+### 1. mix.exsの設定
+
+``mix.exs``の``deps``に``phoenix_pubsub``を追加します。
+
+```
+  defp deps do
+    [
+      {:cowboy, git: "https://github.com/ninenines/cowboy.git", tag: "2.0.0-pre.7"},
+      {:phoenix_pubsub, "~> 1.0"} # ココ! これを追加
+    ]
+  end
+```
