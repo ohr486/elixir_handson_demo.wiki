@@ -56,6 +56,38 @@ phoenix_pubsubは名前の通り[phoenix](http://www.phoenixframework.org/)の�
   end
 ```
 
+## PubSubの動作確認
+
+``iex -S mix``でアプリを起動して以下の操作を実行して動作確認をします。
+
+### 1. トピックの購読を開始(subscribe)
+
+トピックの購読は``Phoenix.PubSub.subscribe(PubSubプロセス名, トピック名)``で行います。
+スーパバイザで``:chat_pubsub``という名前でPubSubを監視対象に加えたので、``topic1``という名前のトピックを購読するには以下の操作を行います。
+
+```
+iex > Phoenix.PubSub.subscribe(:chat_pubsub, "topic1")
+:ok
+iex >
+```
+
+### 2. トピックにメッセージを送信(broadcast)
+
+メッセージの送信は``Phoenix.PubSub.broadcast(PubSubプロセス名, トピック名, メッセージ)``で行います。
+``topic1``に``my-message``を送信するには以下の様に実行します。
+
+```
+iex > Phoenix.PubSub.broadcast(:chat_pubsub, "topic1", "my-message")
+:ok
+iex >
+```
+
+### 3. メッセージの受信確認(flush)
+
+
+
+
+### 4. トピックの購読を停止(unsubscribe)
 
 
 
