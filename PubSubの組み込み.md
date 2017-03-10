@@ -84,10 +84,24 @@ iex >
 
 ### 3. メッセージの受信確認(flush)
 
+メッセージが届いているかどうかは、コンソール上で``flush()``を実行すれば確認できます。
+上の操作の直後にメッセージを確認すると、
 
+```
+iex > flush()
+"my-message"
+:ok
+iex >
+```
 
+と``my-message``が受け取れていることがみて取れます。
 
 ### 4. トピックの購読を停止(unsubscribe)
 
+購読を停止するには``Phoenix.PubSub.unsubscribe(PubSubプロセス名, トピック名)``とします。
 
-
+```
+iex > Phoenix.PubSub.unsubscribe(:chat_pubsub, "topic1")
+:ok
+iex >
+```
