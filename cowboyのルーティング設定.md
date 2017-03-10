@@ -30,7 +30,35 @@ cowboyアプリの作成は以下の手順で進めます。
      mod: {Demo.Application, []}]
   end
 ```
+### 3. cowboyの起動処理を追加する
 
-### 3. ルーティングを定義する
+cowboyの起動処理は``lib/demo/application.ex``の中に記載します。
+アプリのスーパバイザーの下に、cowboyを起動するワーカーを以下の様に設定してください。
 
-### 4. ルーティングひ紐づけられたハンドラを作成する
+```
+  def start(_type, _args) do
+    import Supervisor.Spec, warn: false
+
+    # Define workers and child supervisors to be supervised
+    children = [
+      # Starts a worker by calling: Demo.Worker.start_link(arg1, arg2, arg3)
+      # worker(Demo.Worker, [arg1, arg2, arg3]),
+      worker(__MODULE__, [], function: :start_cowboy) # ココ! アプリのスーパバイザーにstart_cowboyを処理するワーカーを追加
+    ]
+
+    # See http://elixir-lang.org/docs/stable/elixir/Supervisor.html
+    # for other strategies and supported options
+    opts = [strategy: :one_for_one, name: Demo.Supervisor]
+    Supervisor.start_link(children, opts)
+  end
+
+  # cowboyの起動処理
+  def start_cowboy do
+    # 〜略〜
+  end
+```
+
+
+### 4. ルーティングを定義する
+
+### 5. ルーティングひ紐づけられたハンドラを作成する
