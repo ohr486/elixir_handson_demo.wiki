@@ -11,21 +11,31 @@ cowboy_websocketモジュールはWebSocketハンドラのインターフェー�
 
 ```
 # [必須]最初の接続時に呼ばれるコールバック関数
-init(Req, State)
-  -> {cowboy_websocket, Req, State}
-   | {cowboy_websocket, Req, State, Opts}
+def init(req, state) do
+  ...
+  {:cowboy_websocket, req, state} 又は {:cowboy_websocket, req, state, opts}
+end
 
 # [任意]プロトコルがHTTPからWebSocketに変わった(Upgradeした)時に1度だけ呼ばれるコールバック関数
-websocket_init(State) -> CallResult
+def websocket_init(state) do
+  ...
+end
 
 # [必須]WebSocketの接続でデータを受け取った時に呼ばれるコールバック関数
-websocket_handle(InFrame, State) -> CallResult
+def websocket_handle(in_frame, state) do
+  ...
+end
 
 # [必須]ハンドラのプロセスがElixir(Erlang)のメッセージを受け取った時に呼ばれるコールバック関数
-websocket_info(Info, State) -> CallResult
+def websocket_info(info, state) do
+  ...
+end
 
 # [任意]接続がきれた時に呼ばれるコールバック関数
-terminate(Reason, undefined, State) -> ok
+def terminate(reason, undefined, state) do
+  ...
+  :ok
+end
 ```
 
 
