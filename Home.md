@@ -36,7 +36,7 @@
 
 * [[WebsocketHandlerの作成]]
 
-* [[PubSub]]
+* [[PubSubの組み込み]]
 
 ## 次のステップは？
 
