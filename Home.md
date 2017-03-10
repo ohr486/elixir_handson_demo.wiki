@@ -34,7 +34,7 @@
 
 * [[WebsocketHandlerの作成]]
 
-## その次は
+## 次のステップは？
 
 * [Phoenixハンズオン](https://github.com/ohr486/tokyoex_handson_demo)
 
