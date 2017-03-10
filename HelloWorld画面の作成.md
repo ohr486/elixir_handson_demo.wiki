@@ -28,3 +28,14 @@ HelloWorld画面を作成する為、以下の作業を行います。
 ### 2. Demo.HelloHandlerを作成
 
 [cowboyのハンドラ設定](https://github.com/ohr486/elixir_handson_demo/wiki/cowboy%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%83%A9%E8%A8%AD%E5%AE%9A)を参考に、``lib/demo``ディレクトリ以下に``hello_handler.ex``ファイルを以下の様に作成してください。
+
+```
+defmodule Demo.HelloHandler do
+  def init(req, opts) do
+    headers = %{"content-type" => "text/plain"}
+    body = "Hello, Cowboy Handler!"
+    req2 = :cowboy_req.reply(200, headers, body, req)
+    {:ok, req2, opts}
+  end
+end
+```
