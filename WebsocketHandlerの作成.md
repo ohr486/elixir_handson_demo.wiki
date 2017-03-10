@@ -107,6 +107,7 @@ WebSocketの通信が始まった際に一度だけcallされる``websocket_init
 接続が切断されると、``terminate``がcallされるので、以下の様にして購読を停止します。
 
 ```
+  # 接続が切断された時に、購読を停止する
   def terminate(_reason, _req, _opts) do
     Phoenix.PubSub.unsubscribe(:chat_pubsub, "mytopic")
     :ok
@@ -115,5 +116,6 @@ WebSocketの通信が始まった際に一度だけcallされる``websocket_init
 
 ## チャットの実装
 
+以上の関数を実装したハンドラは[こちら](https://github.com/ohr486/elixir_handson_demo/blob/master/lib/demo/web_socket_handler.ex)になります。
 
-
+モジュールの最初に、``@behaviour :cowboy_websocket``と宣言している事に注意してください。
