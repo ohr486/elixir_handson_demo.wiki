@@ -28,5 +28,5 @@ end
 例えば、ステータスコードとして``200``、ヘッダとして``content-type``が``text/plain``、ボディに``hoo``とするレスポンスを返す場合は、以下の様に``reply``をコールします。
 
 ```
-req2 = :cowboy_req.reply(200, %{"content-type" => "text/plain"}, "hoo", req1
+req2 = :cowboy_req.reply(200, %{"content-type" => "text/plain"}, "hoo", req1)
 ```
