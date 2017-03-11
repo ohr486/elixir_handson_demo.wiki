@@ -40,6 +40,8 @@
 
 ## 次のステップは？
 
+* [ElixirSchool](https://elixirschool.com/jp)
+
 * [Phoenixハンズオン](https://github.com/ohr486/tokyoex_handson_demo)
 
 ## 最後に
